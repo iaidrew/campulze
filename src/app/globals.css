@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global background */
+body {
+  background-color: #0B0F19;
+  color: white;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Card utility */
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Primary button */
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #6366f1;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background: #1f2937;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* Input fields */
+.input {
+  background: #111827;
+  border: 1px solid #1f2937;
+  padding: 8px 12px;
+  border-radius: 8px;
+  width: 100%;
+}
